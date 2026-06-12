@@ -1,0 +1,28 @@
+                                  Recoded HINTS 5 Cycle 3 variables - frequency tables                                  
+
+                                                   The FREQ Procedure
+
+gender    Frequency
+--------------------
+Male              8
+Female            8
+
+edu                                  Frequency
+-----------------------------------------------
+Less than high school                        4
+12 years or completed high school            2
+Some college                                 4
+College graduate or higher                   5
+
+seekcancerinfo    Frequency
+----------------------------
+No                        7
+Yes                       8
+
+generalhealth    Frequency
+---------------------------
+Excellent                2
+Very good                4
+Good                     4
+Fair                     2
+Poor                     2

@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_surveyfreq_jackknife_edu_gender",
+  "source_file": "scripts/hints.sas",
+  "source_blob_sha": "fdac2e9b34a6fec3275d4c11711436f13bc67327",
+  "source_commit": "598f02ff74a3d401af6c3b7cddea5a14054c5462",
+  "tier": "real_data",
+  "notes": "SURVEYFREQ edu*gender cross-tab with jackknife replicate weights (cl row col wchisq) from hints.sas (p.15). Adapted to a representative four-replicate weight set against 12 sample rows carrying edu, gender, and the TG_all_FINWT0/1-4 weight columns; sample rows stand in for library.hints5_cycle3_public."
+}

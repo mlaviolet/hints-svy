@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-06-12T20:19:06Z",
+  "_captured_run_id": "r_019ebd7c83337b7197d128046ebfa3b8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT $Stratum defined (3 ranges).",
+    "NOTE: FORMAT MailHHA defined (4 ranges).",
+    "NOTE: FORMAT $StrongN defined (5 ranges).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

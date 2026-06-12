@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-06-12T20:22:31Z",
+  "_captured_run_id": "r_019ebd7f0b2d7c538b44b6bf835016ac",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SURVEYFREQ completed."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

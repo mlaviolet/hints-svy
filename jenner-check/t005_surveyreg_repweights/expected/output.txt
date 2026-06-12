@@ -1,0 +1,48 @@
+                        Multivariable linear regression of gender and education on GeneralHealth                        
+                                                        page 18                                                         
+                                                Using replicate weights                                                 
+
+
+                         The SURVEYREG Procedure
+
+  Number of Observations          12
+
+  Dependent Variable: generalhealth
+
+  Weight Variable: TG_all_FINWT0
+  Variance Estimation: Jackknife
+  REPWEIGHTS: 4 variables
+  REPWEIGHTS DF = 3
+  Jackknife Coefficients = 0.98
+
+                      Estimated Regression Coefficients
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|
+----------------------------------------------------------------------------
+Intercept                   1.492935        0.180622      8.2655      0.0004
+edu_1.0                     1.539319        0.575400      2.6752      0.0441
+edu_2.0                     0.365251        0.410978      0.8887      0.4149
+edu_3.0                    -0.155063        0.571576     -0.2713      0.7970
+edu_4.0                    -0.256571        0.671150     -0.3823      0.7180
+gender_1.0                  0.535449        0.325962      1.6427      0.1614
+gender_2.0                  0.957486        0.357524      2.6781      0.0439
+----------------------------------------------------------------------------
+
+                      Model-Based Standard Errors
+
+Parameter                 |Estimate|   Model Std Err  Design Std Err
+--------------------------------------------------------------------
+Intercept                   1.492935        0.266783        0.180622
+edu_1.0                     1.539319        0.773582        0.575400
+edu_2.0                     0.365251        0.815882        0.410978
+edu_3.0                     0.155063        0.815534        0.571576
+edu_4.0                     0.256571        0.898929        0.671150
+gender_1.0                  0.535449        0.516663        0.325962
+gender_2.0                  0.957486        0.500679        0.357524
+--------------------------------------------------------------------
+
+  R-Square = 0.3393
+  Root MSE = 16.4203
+  Dependent Mean = 2.6956
+  Denominator DF = 5
+

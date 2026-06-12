@@ -1,0 +1,10 @@
+                                      HINTS 5 Cycle 1 - public-use formats applied                                      
+
+
+  Obs              STRATUM  HIGHSPANLI    ADULTSINHH                              MAILHHADULTS                  SEEKCANCERINFO                         GENDERC                          EDUCATION  STRONGNEEDHEALTHINFO_OS
+-----  -------------------  ----------  ------------  ----------------------------------------  ------------------------------  ------------------------------  ---------------------------------  -----------------------
+    1  Appalachia Stratum          Yes           Yes  Number of adults living in the household                             Yes                            Male                   College graduate  Verbatim response
+    2  High Minority Areas          No           Yes  Number of adults living in the household                              No                          Female  12 years or completed high school  Verbatim response
+    3  Low Minority Areas          Yes            No  Number of adults living in the household                             Yes                            Male                       Postgraduate  Verbatim response
+    4  Appalachia Stratum           No  Missing data            Missing data (Not Ascertained)  Missing data (Not Ascertained)  Missing data (Not Ascertained)     Missing data (Not Ascertained)  -9
+
