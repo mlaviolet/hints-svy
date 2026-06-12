@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-06-12T20:22:31Z",
+  "_captured_run_id": "r_019ebd7ef39e7bf18f1990e530d641de",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: FORMAT seekcancerinfof defined (2 ranges).",
+    "NOTE: Read 16 rows from DATALINES.",
+    "NOTE: PROC FREQ statement used."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

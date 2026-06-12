@@ -1,0 +1,8 @@
+{
+  "bundle": "t005_surveyreg_repweights",
+  "source_file": "scripts/hints.sas",
+  "source_blob_sha": "fdac2e9b34a6fec3275d4c11711436f13bc67327",
+  "source_commit": "598f02ff74a3d401af6c3b7cddea5a14054c5462",
+  "tier": "real_data",
+  "notes": "SURVEYREG of GeneralHealth on edu+gender with jackknife replicate weights and SOLUTION, from hints.sas (p.18). Adapted to a four-replicate weight set against 12 sample rows; sample rows stand in for library.hints5_cycle3_public."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_recode_seekcancerinfo_freq",
+  "source_file": "scripts/hints.sas",
+  "source_blob_sha": "fdac2e9b34a6fec3275d4c11711436f13bc67327",
+  "source_commit": "598f02ff74a3d401af6c3b7cddea5a14054c5462",
+  "tier": "real_data",
+  "notes": "Recoding step from hints.sas (pp.14-15): temporary PROC FORMAT plus the gender/edu/seekcancerinfo/generalhealth recode logic, copied verbatim from the repo, run against 16 sample rows that exercise every recode branch including the negative-code-to-missing paths; PROC FREQ tallies the recoded formatted variables. Sample rows stand in for library.hints5_cycle3_public."
+}

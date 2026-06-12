@@ -1,0 +1,63 @@
+                      Multivariable logistic regression of gender and education on SeekCancerInfo                       
+                                                        page 17                                                         
+
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Observations         12
+  Number of Events                6
+  Number of Non-Events            6
+  Link Function               logit
+  Variance Method         JACKKNIFE
+  Replicate Weights               4
+  DF                              3
+
+                Model Fit Statistics
+
+  -2 Log Likelihood         15.2993
+  AIC                       29.2993
+  SC                        32.6936
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                   0.061326        0.039459      1.5542      0.2180       -0.064250        0.186902
+GENDER_1.0                 -0.089032        0.070061     -1.2708      0.2934       -0.311999        0.133934
+GENDER_2.0                 -0.164761        0.050839     -3.2409      0.0478       -0.326553       -0.002969
+EDU_1.0                    -0.669657        0.053024    -12.6293      0.0011       -0.838403       -0.500911
+EDU_2.0                    -0.729857        0.039726    -18.3721      0.0004       -0.856284       -0.603430
+EDU_3.0                     0.665023        0.057950     11.4758      0.0014        0.480601        0.849446
+EDU_4.0                     0.678244        0.051754     13.1051      0.0010        0.513539        0.842949
+------------------------------------------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+GENDER_1.0                    0.9148
+GENDER_2.0                    0.8481
+EDU_1.0                       0.5119
+EDU_2.0                       0.4820
+EDU_3.0                       1.9445
+EDU_4.0                       1.9704
+------------------------------------
+
+               Exponentiated Parameter Estimates
+
+Parameter                   Estimate   Exp(Estimate)
+------------------------------------------------------
+Intercept                   0.061326        1.063245
+GENDER_1.0                 -0.089032        0.914816
+GENDER_2.0                 -0.164761        0.848096
+EDU_1.0                    -0.669657        0.511884
+EDU_2.0                    -0.729857        0.481978
+EDU_3.0                     0.665023        1.944536
+EDU_4.0                     0.678244        1.970416
+------------------------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant      61.1
+  Percent Discordant      27.8
+  c Statistic           0.6667

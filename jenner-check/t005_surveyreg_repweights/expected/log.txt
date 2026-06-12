@@ -1,0 +1,24 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA hints5_cycle3
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote hints5_cycle3 (12 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to Multivariable linear regression of gender and education on GeneralHealth.
+NOTE: Option TITLE2 changed to page 18.
+NOTE: Option TITLE3 changed to Using replicate weights.
+NOTE: PROC SURVEYREG data=hints5_cycle3
+
+NOTE: Using Python scipy version 1.16.3
+NOTE: ODS plot written: surveyreg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: surveyreg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: surveyreg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: surveyreg_qq_plot.spec.json
+NOTE: PROC SURVEYREG completed.

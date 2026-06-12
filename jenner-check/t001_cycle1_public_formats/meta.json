@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_cycle1_public_formats",
+  "source_file": "scripts/HINTS 5 Cycle 1 Public Formats.sas",
+  "source_blob_sha": "b86ffad7b6920c138d2a7a06e5ed9df98fe2f14c",
+  "source_commit": "598f02ff74a3d401af6c3b7cddea5a14054c5462",
+  "tier": "real_data",
+  "notes": "Representative diverse subset of the repo's NCI-provided Cycle 1 public-use PROC FORMAT VALUE definitions (numeric value lists, numeric range 00-12, $-char formats, char range A-Z), applied to four sample survey rows via PROC PRINT. Format definitions copied verbatim from the repo file; sample rows synthesized to exercise the labels."
+}

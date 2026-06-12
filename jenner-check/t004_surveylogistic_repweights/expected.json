@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-06-12T20:22:31Z",
+  "_captured_run_id": "r_019ebd7f20ed7a33864f1e2a097b8aa6",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROC SURVEYLOGISTIC completed."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
